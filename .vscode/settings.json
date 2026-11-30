@@ -1,0 +1,5 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "disabled",
+    "cmake.sourceDirectory": "/Users/yurii/Desktop/Flutter Apps/Shpora/linux"
+}

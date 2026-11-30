@@ -1,0 +1,133 @@
+name: app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  audioplayers: ^6.1.0
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+  assets:
+    - assets/images/MusicalNote.png
+    - assets/audio/Beyond_Limits.mp3
+    - assets/images/arrow.png
+    - assets/images/logo.png
+    - assets/images/background.png
+    - assets/images/Activities/DavaiPogovorim.png
+    - assets/images/Activities/LetsPlay.png
+    - assets/images/Activities/KeepCalm.png
+    - assets/images/Activities/HandleIt.png
+    - assets/images/Activities/WhatIf.png
+    - assets/images/Activities/Together.png
+    - assets/images/Activities/Sounds.png
+    - assets/images/Ages/age0to2.png
+    - assets/images/Ages/age2to4.png
+    - assets/images/Ages/age4to6.png
+    - assets/images/Ages/age6to8.png
+    - assets/images/DP1.jpeg
+    - assets/images/Activities/DavaiPogovorim/emotions.png
+    - assets/images/Activities/DavaiPogovorim/identicalToys.png
+    - assets/images/Activities/DavaiPogovorim/mirroring.png
+    - assets/images/Activities/DavaiPogovorim/redirecting.png
+    - assets/images/Activities/DavaiPogovorim/simpleSpeech.png
+    - assets/images/Activities/HandleIt/Now1.png
+    - assets/images/Activities/HandleIt/Then1.png
+    - assets/images/Activities/HandleIt/Now2.png
+    - assets/images/Activities/HandleIt/Then2.png
+    - assets/images/Activities/HandleIt/Now3.png
+    - assets/images/Activities/HandleIt/Then3.png
+    - assets/images/Activities/HandleIt/Now4.png
+    - assets/images/Activities/HandleIt/Then4.png
+    - assets/images/Activities/HandleIt/Son.png
+    - assets/images/Activities/HandleIt/Eda.png
+    - assets/images/Activities/KeepCalm/Tactile.png
+    - assets/images/Activities/KeepCalm/VestSyst.png
+    - assets/images/Activities/KeepCalm/ProPrio.png
+    - assets/images/game/animals.png
+    - assets/images/game/cars.png
+    - assets/images/game/cubes.png
+    - assets/images/game/dishes.png
+    - assets/images/game/dolls.png
+    - assets/images/game/garage.png
+    - assets/images/game/instruments.png
+    
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+     - family: MyFont
+       fonts:
+         - asset: assets/fonts/MFEVOLT special FREE.otf
+     - family: MyFont2
+       fonts:
+         - asset: assets/fonts/Inra.ttf
+     - family: MyFont3
+       fonts:
+         - asset: assets/fonts/Horovod.ttf
+  
+  
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
